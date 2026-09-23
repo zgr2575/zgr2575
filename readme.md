@@ -89,18 +89,3 @@ Visitor Count:
 	•	Portfolio: https://zaneruheim.me
 ---
 
-📌 Profile Tips
-	•	Pin only the projects that demonstrate real skill — not experiments.
-	•	Add GIFs or short demos to READMEs so people instantly get what you built.
-	•	Use GitHub Actions to keep repos clean and automated.
-	•	Write READMEs like mini landing pages — clear, scannable, and helpful.
-
----
-
-ASCII Signature
-
-  ____  ____  ____  ____  ____  ____  ____ 
- ||z ||||g ||||r ||||2 ||||5 ||||7 ||||5 ||
- ||__||||__||||__||||__||||__||||__||||__||
- |/__\||/__\||/__\||/__\||/__\||/__\||/__\|
-
