@@ -63,8 +63,9 @@ A lightweight, flexible web proxy built for experimentation, debugging, and secu
 🔗 https://github.com/zgr2575/SlowGuardian
 
 ### **zaneruheim.me** — Portfolio  
-My personal site showcasing projects, skills, and experiments.  
-🔗 https://zaneruheim.me
+I design and build websites for small businesses in Ohio. Two examples from the Mahoning Valley are [the ordering flow for Walrus Subs](https://zaneruheim.me/work/walrus-subs) and [the service area directory for Pile Pickers](https://zaneruheim.me/work/pilepickers).
+
+For a new site, see [website design and pricing](https://zaneruheim.me/services/web-design). If you already have a developer and want a second opinion, see [what I check in a website audit](https://zaneruheim.me/services/website-consulting).
 
 ---
 
