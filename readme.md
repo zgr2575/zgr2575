@@ -67,9 +67,13 @@ I design and build websites for small businesses in Ohio. Two examples from the 
 
 For a new site, see [website design and pricing](https://zaneruheim.me/services/web-design). If you already have a developer and want a second opinion, see [what I check in a website audit](https://zaneruheim.me/services/website-consulting).
 
+### Douglas — local AI
+
+I demonstrated Douglas on my own workstation at Ohio Tech Day. [Daniel Herrmann covered the demo for Ohio Tech News](https://www.ohiotechnews.com/running-local-a-year-later-mcctc-is-building-ai-right-here/). You can [explore the interface](https://zaneruheim.me/work/design#douglas) and [verify my IT Specialist Python credential](https://www.credly.com/badges/e0c67da1-0640-42f3-be0b-b34b723a4bbc/public_url).
+
 ---
 
-## 📊 Optional GitHub Widgets
+## 📊 GitHub activity
 
 **Stats:**  
 
@@ -78,11 +82,6 @@ For a new site, see [website design and pricing](https://zaneruheim.me/services/
 Top Languages:
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zgr2575&layout=compact&theme=dark)](https://github.com/zgr2575)
-
-Visitor Count:
-
-![Visitor Count](https://profile-counter.glitch.me/zgr2575/count.svg)
-
 
 ---
 
