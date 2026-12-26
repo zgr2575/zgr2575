@@ -19,4 +19,3 @@ I built [Douglas](https://zaneruheim.me/work/design#douglas) for coding and rese
 
 - **[SmarterBackend](https://github.com/zgr2575/SmarterBackend)** serves static sites with Node.js and provides an optional API for checking uptime and CPU usage.
 - **[SlowGuardian](https://github.com/zgr2575/SlowGuardian)** is a web proxy with custom themes and a plugin for saving and searching bookmarks.
-- **[Glow](https://zgr2575.github.io/glow-radium-girls/)** lets you choose your path through the story of the Radium Girls in the 1920s.
